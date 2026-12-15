@@ -1,0 +1,32 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "botguard"
+version = "0.1.0"
+description = "Detect when your AI agent is talking to another bot and going nowhere. Works with Langfuse."
+readme = "README.md"
+license = "MIT"
+requires-python = ">=3.10"
+dependencies = []
+keywords = ["llm", "ai-agents", "langfuse", "observability", "bot-detection", "loop-detection"]
+classifiers = [
+    "Programming Language :: Python :: 3",
+    "Intended Audience :: Developers",
+    "Topic :: Software Development :: Libraries",
+]
+
+[project.optional-dependencies]
+langfuse = ["langfuse>=5.0"]
+sim = ["openai>=1.0"]
+dev = ["pytest>=7", "langfuse>=5.0"]
+
+[project.scripts]
+botguard-langfuse-scorer = "botguard.langfuse_scorer:main"
+
+[tool.setuptools]
+packages = ["botguard"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
