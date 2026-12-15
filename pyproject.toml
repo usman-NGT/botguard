@@ -8,7 +8,7 @@ version = "0.1.0"
 description = "Detect when your AI agent is talking to another bot and going nowhere. Works with Langfuse."
 readme = "README.md"
 license = "MIT"
-requires-python = ">=3.10"
+requires-python = ">=3.11"
 dependencies = []
 keywords = ["llm", "ai-agents", "langfuse", "observability", "bot-detection", "loop-detection"]
 classifiers = [
